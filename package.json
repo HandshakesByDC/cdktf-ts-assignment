@@ -35,7 +35,7 @@
     "cdktf-vitest": "^0.1.2",
     "typescript": "^5.9.3",
     "unplugin-swc": "^1.5.1",
-    "vitest": "^2.1.8"
+    "vitest": "^4.1.0"
   },
   "dependencies": {
     "@cdktn/provider-aws": "^21.23.0",
